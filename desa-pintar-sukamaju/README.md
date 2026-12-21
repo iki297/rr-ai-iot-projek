@@ -16,5 +16,6 @@ Kode dari seri video **Desa Pintar Sukamaju** (Pak Kades dan warga desa). Semua 
 | [08-rumah-mewah-jepri](08-rumah-mewah-jepri/) | Rumah Mewah Serba Otomatis (Kak Jepri) |
 | [09-robot-pembersih-aca](09-robot-pembersih-aca/) | Robot Pembersih Rumah (Kak Aca) |
 | [10-pompa-hidram-sura](10-pompa-hidram-sura/) | Pompa Hidram + Keran Otomatis (Kak Sura) |
+| [11-tenaga-surya-rizqi](11-tenaga-surya-rizqi/) | Rumah Tenaga Surya (Kak Rizqi) |
 
 Mulai dari folder `05-wifi-server-desa-azka` untuk menyiapkan server desa (Mosquitto + Node-RED).
