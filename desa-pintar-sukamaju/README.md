@@ -17,5 +17,6 @@ Kode dari seri video **Desa Pintar Sukamaju** (Pak Kades dan warga desa). Semua 
 | [09-robot-pembersih-aca](09-robot-pembersih-aca/) | Robot Pembersih Rumah (Kak Aca) |
 | [10-pompa-hidram-sura](10-pompa-hidram-sura/) | Pompa Hidram + Keran Otomatis (Kak Sura) |
 | [11-tenaga-surya-rizqi](11-tenaga-surya-rizqi/) | Rumah Tenaga Surya (Kak Rizqi) |
+| [12-pos-ronda-alvin](12-pos-ronda-alvin/) | Pos Ronda Pintar (Kak Alvin) |
 
 Mulai dari folder `05-wifi-server-desa-azka` untuk menyiapkan server desa (Mosquitto + Node-RED).
