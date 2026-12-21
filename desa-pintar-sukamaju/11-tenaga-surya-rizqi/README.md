@@ -23,6 +23,8 @@ Sistem ini **off-grid** (aki + pindah sumber otomatis): tidak tersambung dan tid
 - LM2596 (diatur 5V)
 
 ## Wiring
+![Wiring Rumah Tenaga Surya Kak Rizqi](wiring.png)
+
 - Panel > PZEM-017 (shunt) > solar charge controller > aki 12V > inverter
 - Relay (L dan N): COM > beban, NO > output inverter, NC > PLN. Relay mati = beban pakai PLN
 - PZEM-017 A/B > MAX485 A/B; MAX485 RO > GPIO 16, DI > GPIO 17, DE+RE > GPIO 4
